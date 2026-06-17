@@ -1,0 +1,64 @@
+/* // lo que se ve en la pantalla */
+.Timer-page {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+.Timer-display {
+  background-color: #f2f2f2;
+  border: 1px solid #cccccc;
+  padding: 20px;
+  width: 300px;
+  margin: 0 auto 20px auto; 
+  border-radius: 8px;
+}
+
+.Timer-display p {
+  font-size: 20px;
+  margin: 0;
+}
+
+
+.Timer-counter {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333333;
+}
+
+
+.Timer-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px; 
+}
+
+
+.Timer-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+}
+
+
+.start-btn {
+  background-color: green;
+}
+
+.stop-btn {
+  background-color: red;
+}
+
+.reset-btn {
+  background-color: gray;
+}
+
+
+.Timer-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

@@ -1,0 +1,16 @@
+* {
+background-color: cornflowerblue;
+}
+.saludo{
+  font-size: 60px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-style: italic;
+  color: rgb(49, 29, 3);
+}
+
+.text{
+  font-size: 30px;
+  font-family: sans-serif;
+  font-style: bold;
+  color: blueviolet;
+}

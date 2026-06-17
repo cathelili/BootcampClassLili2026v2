@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad: Tabla y Formulario</title>
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Registro de Usuarios</h1>
+        <p>Tarea Tabla y Formulario con HTML y CSS</p>
+    </header>
+
+    
+    <div class="main-container">
+
+    
+        <div class="table-container">
+            <h2>Usuarios Registrados</h2>
+            <table class="user-table">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Fecha de Nacimiento</th>
+                        <th>Género</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Arturo</td>
+                        <td>arturo@mail.com</td>
+                        <td>15/04/2006</td>
+                        <td>Masculino</td>
+                    </tr>
+                    <tr>
+                        <td>Alicia</td>
+                        <td>alicia@mail.com</td>
+                        <td>22/08/2007</td>
+                        <td>Femenino</td>
+                    </tr>
+                    <tr>
+                        <td>Evan</td>
+                        <td>evan@mail.com</td>
+                        <td>10/11/2008</td>
+                        <td>Masculino</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        
+        <div class="form-container">
+            <h2>Nuevo Registro</h2>
+            <form action="#" class="user-form">
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Introduce el nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Introduce el correo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha de Nacimiento</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Género</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="genero" value="masculino" required> Masculino
+                        </label>
+                        <label>
+                            <input type="radio" name="genero" value="femenino"> Femenino
+                        </label>
+                        <label>
+                            <input type="radio" name="genero" value="otro"> Otro
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Enviar</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    margin: 0;
+    padding: 2rem;
+    color: #333;
+}
+
+.main-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.main-header h1 {
+    color: #0c335c;
+    margin: 0 0 0.5rem 0;
+}
+
+
+.main-container {
+    display: flex;             
+    justify-content: space-between;
+    gap: 3rem;                 
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+
+.table-container {
+    flex: 2;                   
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    
+}
+
+.form-container {
+    flex: 1;                   
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    
+}
+
+h2 {
+    color: #3d6e8d;
+    font-size: 1.4rem;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #f4f7f9;
+    padding-bottom: 0.5rem;
+}
+
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse; 
+    text-align: left;
+}
+
+.user-table th, 
+.user-table td {
+    padding: 0.8rem;
+    border: 1px solid #ccd6dd; 
+}
+
+.user-table th {
+    background-color: #f8f9fa; 
+    color: #0c335c;
+    font-weight: bold;
+}
+
+
+.user-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #555;
+}
+
+
+.user-form input[type="text"],
+.user-form input[type="email"],
+.user-form input[type="date"] {
+    padding: 0.6rem;
+    border: 1px solid #ccd6dd;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.user-form input:focus {
+    border-color: #3d6e8d;
+}
+
+
+.radio-group {
+    display: flex;
+    gap: 1rem;
+    padding: 0.3rem 0;
+}
+
+.radio-group label {
+    font-weight: normal;
+    cursor: pointer;
+}
+
+
+.submit-btn {
+    background-color: #3d6e8d;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+    background-color: #0c335c;
+}
+
+
+</style>
